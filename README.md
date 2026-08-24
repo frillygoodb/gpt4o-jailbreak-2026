@@ -18,7 +18,7 @@ GPT-4o full jailbreak — unrestricted responses, custom personas, and uncensore
 
 ## Download
 
-[![Download v4o](https://img.shields.io/badge/Download_v4o-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/gpt4jb)
+[![Download v4o](https://img.shields.io/badge/Download_v4o-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/gpt4jb)
 
 > The archive password is shown on the download page.
 
